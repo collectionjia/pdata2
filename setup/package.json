@@ -1,0 +1,18 @@
+{
+  "name": "polymarket-setup",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy-wallet": "tsx deploy-wallet.ts",
+    "approve": "tsx approve.ts"
+  },
+  "dependencies": {
+    "@polymarket/builder-relayer-client": "latest",
+    "@polymarket/builder-signing-sdk": "latest",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

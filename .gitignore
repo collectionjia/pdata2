@@ -1,0 +1,12 @@
+.env
+.env.local
+.DS_Store
+target/
+node_modules/
+dist/
+*.log
+.run/
+
+# Kronos Python service
+kronos-service/.venv/
+kronos-service/vendor/
